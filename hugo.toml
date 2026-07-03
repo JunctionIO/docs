@@ -1,0 +1,23 @@
+baseURL = "https://junction.georgeff.co"
+title = "Junction"
+
+[module]
+  [[module.imports]]
+    path = "github.com/alex-shpak/hugo-book"
+
+[params]
+  BookTheme = "auto"
+  BookSearch = false
+  BookToC = false
+  BookSection = "docs"
+
+[[menu.after]]
+  name = "GitHub"
+  url = "https://github.com/JunctionIO"
+  weight = 1
+  [menu.after.params]
+    BookIcon = "github"
+
+[markup.highlight]
+  style = "dracula"
+  noClasses = true
