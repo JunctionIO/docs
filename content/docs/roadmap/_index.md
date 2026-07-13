@@ -12,7 +12,7 @@ Junction ships as `0.x.x` with an unstable `/v0` API contract. The items below a
 ## Before `1.0.0`
 
 - [x] ~~**Trace ID propagation to destinations** — outbound delivery requests carry the trace ID as an `X-Junction-Trace-ID` header, shipped in `http-destination` `0.2.0`~~
-- [ ] **Integration testing** — full HTTP request cycle, repository SQL, and migration correctness against a real Postgres instance, required before the API contract is frozen
+- [x] ~~**Integration testing** — full HTTP request cycle, repository SQL, and migration correctness verified end-to-end by a test suite covering every endpoint across all resources~~
 - [ ] **Enhanced exception handling & response messaging** — most unanticipated errors currently fall through a single catchall handler and return a generic `JUNCTION_0000`/500, which masks the actual problem from the caller. Needs targeted exception handling with accurate status codes and messaging so callers get an explanation they can act on. See [Errors](/docs/api/errors/).
 - [ ] **Advanced sorting & filtering on log records** — sort event logs by receipt time, filter by trace ID; sort/filter destination delivery history by attempt time and status
 - [ ] **Serializer meta links** — embed canonical URLs to related resources in responses (e.g. a destination response linking to its destination type)
